@@ -1,0 +1,7 @@
+{
+  "/": "pages/index.js",
+  "/_app": "pages/_app.js",
+  "/_document": "pages/_document.js",
+  "/api/admin/system": "pages/api/admin/system.js",
+  "/api/login": "pages/api/login.js"
+}

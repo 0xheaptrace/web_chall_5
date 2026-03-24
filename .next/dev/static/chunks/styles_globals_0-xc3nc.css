@@ -1,0 +1,142 @@
+/* [project]/styles/globals.css [client] (css) */
+html, body {
+  color: #c9d1d9;
+  background-color: #0d1117;
+  margin: 0;
+  padding: 0;
+  font-family: Courier New, Courier, monospace;
+}
+
+.container {
+  justify-content: center;
+  min-height: 100vh;
+  padding: 2rem;
+  display: flex;
+}
+
+.card {
+  width: 100%;
+  max-width: 800px;
+}
+
+h1 {
+  color: #58a6ff;
+  margin-bottom: .5rem;
+  font-size: 2.5rem;
+}
+
+h2 {
+  color: #8b949e;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.subtitle {
+  color: #8b949e;
+  margin-bottom: 2rem;
+}
+
+.section {
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px #0000004d;
+}
+
+.info {
+  color: #8b949e;
+  margin-bottom: 1rem;
+  font-size: .9rem;
+}
+
+.success {
+  color: #3fb950;
+  margin-bottom: .5rem;
+}
+
+.token-box {
+  word-break: break-all;
+  color: #8b949e;
+  background-color: #010409;
+  border: 1px solid #30363d;
+  border-radius: 4px;
+  padding: .5rem;
+  font-size: .8rem;
+}
+
+.code-input {
+  color: #3fb950;
+  resize: vertical;
+  box-sizing: border-box;
+  background-color: #010409;
+  border: 1px solid #30363d;
+  border-radius: 4px;
+  width: 100%;
+  height: 120px;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  font-family: inherit;
+}
+
+.code-input:focus {
+  border-color: #58a6ff;
+  outline: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+  padding: .5rem 1rem;
+  font-family: inherit;
+  font-size: 1rem;
+  transition: opacity .2s;
+}
+
+button:hover {
+  opacity: .8;
+}
+
+.btn-primary {
+  color: #fff;
+  background-color: #238636;
+}
+
+.btn-secondary {
+  color: #fff;
+  background-color: #1f6feb;
+}
+
+.btn-link {
+  color: #58a6ff;
+  background: none;
+  border: none;
+  margin-top: .5rem;
+  padding: 0;
+  text-decoration: underline;
+}
+
+.output-section {
+  background-color: #010409;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+}
+
+.output-section pre {
+  color: #3fb950;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.footer {
+  text-align: center;
+  color: #8b949e;
+  margin-top: 3rem;
+  font-size: .9rem;
+}
+
+/*# sourceMappingURL=styles_globals_0-xc3nc.css.map*/
